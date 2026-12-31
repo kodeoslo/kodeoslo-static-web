@@ -1,0 +1,1437 @@
+{
+    "_id": "6b326487d3215ee9c37bbac6",
+    "ops": [
+        {
+            "id": "ixtdnm0ab",
+            "attribs": {},
+            "portsIn": [
+                {
+                    "name": "Max Pixel Density (DPR)",
+                    "value": 2
+                },
+                {
+                    "name": "FPS Limit",
+                    "value": 0
+                },
+                {
+                    "name": "Reduce FPS unfocussed",
+                    "value": 0
+                },
+                {
+                    "name": "Transparent",
+                    "value": 0
+                },
+                {
+                    "name": "Active",
+                    "value": 1
+                },
+                {
+                    "name": "Focus canvas",
+                    "value": 1
+                }
+            ],
+            "portsOut": [
+                {
+                    "name": "trigger",
+                    "links": [
+                        {
+                            "portIn": "render",
+                            "portOut": "trigger",
+                            "objIn": "9ze1sf0dm",
+                            "objOut": "ixtdnm0ab"
+                        }
+                    ]
+                },
+                {
+                    "name": "width",
+                    "value": 1086
+                },
+                {
+                    "name": "height",
+                    "value": 604
+                },
+                {
+                    "name": "Pixel Density",
+                    "value": 2
+                }
+            ],
+            "objName": "Ops.Gl.MainLoop_v2"
+        },
+        {
+            "id": "zru2fm9np",
+            "attribs": {},
+            "portsIn": [
+                {
+                    "name": "text",
+                    "value": "Kode Oslo"
+                },
+                {
+                    "name": "Draw Mesh",
+                    "value": 0
+                },
+                {
+                    "name": "Scale Mesh",
+                    "value": 0.5
+                },
+                {
+                    "name": "Size index",
+                    "value": 0
+                },
+                {
+                    "name": "Size",
+                    "value": "Auto"
+                },
+                {
+                    "name": "Width",
+                    "value": 512
+                },
+                {
+                    "name": "Height",
+                    "value": 512
+                },
+                {
+                    "name": "Auto Height",
+                    "value": 1
+                },
+                {
+                    "name": "Auto Line Breaks",
+                    "value": 1
+                },
+                {
+                    "name": "font",
+                    "value": "Arial"
+                },
+                {
+                    "name": "weight",
+                    "value": "bold"
+                },
+                {
+                    "name": "fontSize",
+                    "value": 100
+                },
+                {
+                    "name": "align index",
+                    "value": 1
+                },
+                {
+                    "name": "align",
+                    "value": "center"
+                },
+                {
+                    "name": "Vertical align index",
+                    "value": 0
+                },
+                {
+                    "name": "Vertical align",
+                    "value": "Top"
+                },
+                {
+                    "name": "Letter Spacing",
+                    "value": 0
+                },
+                {
+                    "name": "Line Height Add",
+                    "value": 0
+                },
+                {
+                    "name": "Padding Y Top",
+                    "value": 0
+                },
+                {
+                    "name": "Padding Y Bottom",
+                    "value": 0
+                },
+                {
+                    "name": "Padding X",
+                    "value": 0
+                },
+                {
+                    "name": "filter index",
+                    "value": 1
+                },
+                {
+                    "name": "filter",
+                    "value": "linear"
+                },
+                {
+                    "name": "Wrap index",
+                    "value": 2
+                },
+                {
+                    "name": "Wrap",
+                    "value": "clamp to edge"
+                },
+                {
+                    "name": "Anisotropic index",
+                    "value": 0
+                },
+                {
+                    "name": "Anisotropic",
+                    "value": "0"
+                },
+                {
+                    "name": "Reuse Texture",
+                    "value": 1
+                },
+                {
+                    "name": "Show Debug",
+                    "value": 0
+                },
+                {
+                    "name": "Redraw On Font Load",
+                    "value": 1
+                },
+                {
+                    "name": "r",
+                    "value": 1
+                },
+                {
+                    "name": "g",
+                    "value": 1
+                },
+                {
+                    "name": "b",
+                    "value": 1
+                },
+                {
+                    "name": "Opacity",
+                    "value": 1
+                },
+                {
+                    "name": "background R",
+                    "value": 0
+                },
+                {
+                    "name": "background G",
+                    "value": 0
+                },
+                {
+                    "name": "background B",
+                    "value": 0
+                },
+                {
+                    "name": "background A",
+                    "value": 1
+                }
+            ],
+            "portsOut": [
+                {
+                    "name": "Ratio",
+                    "value": 0.22554890219560877
+                },
+                {
+                    "name": "texture",
+                    "links": [
+                        {
+                            "portIn": "Texture",
+                            "portOut": "texture",
+                            "objIn": "p0tycgue0",
+                            "objOut": "zru2fm9np"
+                        }
+                    ]
+                },
+                {
+                    "name": "Aspect",
+                    "value": 4.433628318584071
+                },
+                {
+                    "name": "Num Lines",
+                    "value": 1
+                }
+            ],
+            "objName": "Ops.Gl.Textures.TextTexture_v6"
+        },
+        {
+            "id": "p0tycgue0",
+            "attribs": {},
+            "portsIn": [
+                {
+                    "name": "Extrude",
+                    "value": 0.5
+                },
+                {
+                    "name": "Mode index",
+                    "value": 0
+                },
+                {
+                    "name": "Mode",
+                    "value": "Norm"
+                },
+                {
+                    "name": "Axis index",
+                    "value": 0
+                },
+                {
+                    "name": "Axis",
+                    "value": "XYZ"
+                },
+                {
+                    "name": "Coordinates index",
+                    "value": 0
+                },
+                {
+                    "name": "Coordinates",
+                    "value": "Tex Coords"
+                },
+                {
+                    "name": "Channel index",
+                    "value": 0
+                },
+                {
+                    "name": "Channel",
+                    "value": "Luminance"
+                },
+                {
+                    "name": "Flip index",
+                    "value": 0
+                },
+                {
+                    "name": "Flip",
+                    "value": "None"
+                },
+                {
+                    "name": "Range index",
+                    "value": 0
+                },
+                {
+                    "name": "Range",
+                    "value": "0-1"
+                },
+                {
+                    "name": "Offset X",
+                    "value": 0
+                },
+                {
+                    "name": "Offset Y",
+                    "value": 0
+                },
+                {
+                    "name": "Scale",
+                    "value": 1
+                },
+                {
+                    "name": "Calc Normals",
+                    "value": 0
+                },
+                {
+                    "name": "Normal Axis index",
+                    "value": 2
+                },
+                {
+                    "name": "Normal Axis",
+                    "value": "Z"
+                },
+                {
+                    "name": "Discard Zero Values",
+                    "value": 1
+                },
+                {
+                    "name": "colorize",
+                    "value": 1
+                },
+                {
+                    "name": "Colorize Min",
+                    "value": 0
+                },
+                {
+                    "name": "Colorize Max",
+                    "value": 1
+                }
+            ],
+            "portsOut": [
+                {
+                    "name": "trigger",
+                    "links": [
+                        {
+                            "portIn": "render",
+                            "portOut": "trigger",
+                            "objIn": "x4ydgvg1e",
+                            "objOut": "p0tycgue0"
+                        }
+                    ]
+                }
+            ],
+            "objName": "Ops.Gl.ShaderEffects.VertexDisplacementMap_v5"
+        },
+        {
+            "id": "x4ydgvg1e",
+            "attribs": {},
+            "portsIn": [
+                {
+                    "name": "render",
+                    "title": "Trigger"
+                },
+                {
+                    "name": "Render Mesh",
+                    "value": 1,
+                    "title": "Render"
+                },
+                {
+                    "name": "width",
+                    "value": 4
+                },
+                {
+                    "name": "height",
+                    "value": 2
+                },
+                {
+                    "name": "pivot x index",
+                    "value": 1
+                },
+                {
+                    "name": "pivot x",
+                    "value": "center"
+                },
+                {
+                    "name": "pivot y index",
+                    "value": 1
+                },
+                {
+                    "name": "pivot y",
+                    "value": "center"
+                },
+                {
+                    "name": "axis index",
+                    "value": 1
+                },
+                {
+                    "name": "axis",
+                    "value": "xz"
+                },
+                {
+                    "name": "Flip TexCoord X",
+                    "value": 0
+                },
+                {
+                    "name": "Flip TexCoord Y",
+                    "value": 0
+                },
+                {
+                    "name": "num columns",
+                    "value": 50
+                },
+                {
+                    "name": "num rows",
+                    "value": 50
+                }
+            ],
+            "objName": "Ops.Graphics.Meshes.Rectangle_v4"
+        },
+        {
+            "id": "gzjtzbk4o",
+            "attribs": {},
+            "portsIn": [
+                {
+                    "name": "Clear Depth",
+                    "value": 1
+                },
+                {
+                    "name": "r",
+                    "value": 0
+                },
+                {
+                    "name": "g",
+                    "value": 0
+                },
+                {
+                    "name": "b",
+                    "value": 0
+                },
+                {
+                    "name": "a",
+                    "value": 1
+                }
+            ],
+            "portsOut": [
+                {
+                    "name": "trigger",
+                    "links": [
+                        {
+                            "portIn": "Execute",
+                            "portOut": "trigger",
+                            "objIn": "07znh3gfg",
+                            "objOut": "gzjtzbk4o"
+                        }
+                    ]
+                }
+            ],
+            "objName": "Ops.Gl.ClearColor"
+        },
+        {
+            "id": "bmv1zrtac",
+            "attribs": {},
+            "portsIn": [
+                {
+                    "name": "posX",
+                    "value": 0
+                },
+                {
+                    "name": "posY",
+                    "value": 0
+                },
+                {
+                    "name": "posZ",
+                    "value": -2
+                },
+                {
+                    "name": "scale",
+                    "value": 1
+                },
+                {
+                    "name": "rotX",
+                    "value": 90
+                },
+                {
+                    "name": "rotY",
+                    "value": 0
+                },
+                {
+                    "name": "rotZ",
+                    "value": 0
+                }
+            ],
+            "portsOut": [
+                {
+                    "name": "trigger",
+                    "links": [
+                        {
+                            "portIn": "render",
+                            "portOut": "trigger",
+                            "objIn": "wm84aeqbn",
+                            "objOut": "bmv1zrtac"
+                        }
+                    ]
+                }
+            ],
+            "objName": "Ops.Graphics.Transform"
+        },
+        {
+            "id": "zx5vvyl14",
+            "attribs": {},
+            "portsOut": [
+                {
+                    "name": "trigger 0",
+                    "links": [
+                        {
+                            "portIn": "Render",
+                            "portOut": "trigger 0",
+                            "objIn": "zru2fm9np",
+                            "objOut": "zx5vvyl14"
+                        }
+                    ]
+                },
+                {
+                    "name": "trigger 7",
+                    "links": [
+                        {
+                            "portIn": "render",
+                            "portOut": "trigger 7",
+                            "objIn": "gzjtzbk4o",
+                            "objOut": "zx5vvyl14"
+                        }
+                    ]
+                },
+                {
+                    "name": "trigger 9",
+                    "links": [
+                        {
+                            "portIn": "render",
+                            "portOut": "trigger 9",
+                            "objIn": "lyy25srmz",
+                            "objOut": "zx5vvyl14"
+                        }
+                    ]
+                },
+                {
+                    "name": "trigger 12",
+                    "links": [
+                        {
+                            "portIn": "render",
+                            "portOut": "trigger 12",
+                            "objIn": "92ddd8wt9",
+                            "objOut": "zx5vvyl14"
+                        }
+                    ]
+                }
+            ],
+            "objName": "Ops.Trigger.Sequence"
+        },
+        {
+            "id": "8e2joccji",
+            "attribs": {},
+            "portsIn": [
+                {
+                    "name": "posX",
+                    "value": -10
+                },
+                {
+                    "name": "posY",
+                    "value": -0.5
+                },
+                {
+                    "name": "posZ",
+                    "value": -15
+                },
+                {
+                    "name": "scale",
+                    "value": 1
+                },
+                {
+                    "name": "rotX",
+                    "value": 90
+                },
+                {
+                    "name": "rotY",
+                    "value": 0
+                },
+                {
+                    "name": "rotZ",
+                    "value": 0
+                }
+            ],
+            "portsOut": [
+                {
+                    "name": "trigger",
+                    "links": [
+                        {
+                            "portIn": "Render",
+                            "portOut": "trigger",
+                            "objIn": "brfxdzi2i",
+                            "objOut": "8e2joccji"
+                        }
+                    ]
+                }
+            ],
+            "objName": "Ops.Graphics.Transform"
+        },
+        {
+            "id": "9ze1sf0dm",
+            "attribs": {},
+            "portsIn": [
+                {
+                    "name": "min distance",
+                    "value": 1
+                },
+                {
+                    "name": "max distance",
+                    "value": 999999
+                },
+                {
+                    "name": "min rot y",
+                    "value": 0
+                },
+                {
+                    "name": "max rot y",
+                    "value": 0
+                },
+                {
+                    "name": "initial radius",
+                    "value": 2
+                },
+                {
+                    "name": "initial axis y",
+                    "value": 0.5
+                },
+                {
+                    "name": "initial axis x",
+                    "value": 0.25
+                },
+                {
+                    "name": "Smoothness",
+                    "value": 1
+                },
+                {
+                    "name": "Speed X",
+                    "value": 1
+                },
+                {
+                    "name": "Speed Y",
+                    "value": 1
+                },
+                {
+                    "name": "Active",
+                    "value": 1
+                },
+                {
+                    "name": "Allow Panning",
+                    "value": 1
+                },
+                {
+                    "name": "Allow Zooming",
+                    "value": 1
+                },
+                {
+                    "name": "Allow Rotation",
+                    "value": 1
+                },
+                {
+                    "name": "restricted",
+                    "value": 1
+                },
+                {
+                    "name": "Identity",
+                    "value": 1
+                }
+            ],
+            "portsOut": [
+                {
+                    "name": "trigger",
+                    "links": [
+                        {
+                            "portIn": "exe",
+                            "portOut": "trigger",
+                            "objIn": "zx5vvyl14",
+                            "objOut": "9ze1sf0dm"
+                        }
+                    ]
+                },
+                {
+                    "name": "radius",
+                    "value": 1
+                },
+                {
+                    "name": "Rot X",
+                    "value": 445.9773352474479
+                },
+                {
+                    "name": "Rot Y",
+                    "value": 82.05749999557294
+                }
+            ],
+            "objName": "Ops.Graphics.OrbitControls_v3"
+        },
+        {
+            "id": "brfxdzi2i",
+            "attribs": {},
+            "portsIn": [
+                {
+                    "name": "Extrude",
+                    "value": 2
+                },
+                {
+                    "name": "Mode index",
+                    "value": 0
+                },
+                {
+                    "name": "Mode",
+                    "value": "Norm"
+                },
+                {
+                    "name": "Axis index",
+                    "value": 0
+                },
+                {
+                    "name": "Axis",
+                    "value": "XYZ"
+                },
+                {
+                    "name": "Coordinates index",
+                    "value": 0
+                },
+                {
+                    "name": "Coordinates",
+                    "value": "Tex Coords"
+                },
+                {
+                    "name": "Channel index",
+                    "value": 0
+                },
+                {
+                    "name": "Channel",
+                    "value": "Luminance"
+                },
+                {
+                    "name": "Flip index",
+                    "value": 0
+                },
+                {
+                    "name": "Flip",
+                    "value": "None"
+                },
+                {
+                    "name": "Range index",
+                    "value": 0
+                },
+                {
+                    "name": "Range",
+                    "value": "0-1"
+                },
+                {
+                    "name": "Offset X",
+                    "value": 0
+                },
+                {
+                    "name": "Offset Y",
+                    "value": 0
+                },
+                {
+                    "name": "Scale",
+                    "value": 1
+                },
+                {
+                    "name": "Calc Normals",
+                    "value": 0
+                },
+                {
+                    "name": "Normal Axis index",
+                    "value": 2
+                },
+                {
+                    "name": "Normal Axis",
+                    "value": "Z"
+                },
+                {
+                    "name": "Discard Zero Values",
+                    "value": 0
+                },
+                {
+                    "name": "colorize",
+                    "value": 1
+                },
+                {
+                    "name": "Colorize Min",
+                    "value": 0
+                },
+                {
+                    "name": "Colorize Max",
+                    "value": 1
+                }
+            ],
+            "portsOut": [
+                {
+                    "name": "trigger",
+                    "links": [
+                        {
+                            "portIn": "render",
+                            "portOut": "trigger",
+                            "objIn": "r90ofhvbh",
+                            "objOut": "brfxdzi2i"
+                        }
+                    ]
+                }
+            ],
+            "objName": "Ops.Gl.ShaderEffects.VertexDisplacementMap_v5"
+        },
+        {
+            "id": "i496f0hhf",
+            "attribs": {},
+            "portsIn": [
+                {
+                    "name": "Width",
+                    "value": 10
+                },
+                {
+                    "name": "Height",
+                    "value": 10
+                },
+                {
+                    "name": "Filter index",
+                    "value": 1
+                },
+                {
+                    "name": "Filter",
+                    "value": "linear"
+                },
+                {
+                    "name": "Wrap index",
+                    "value": 0
+                },
+                {
+                    "name": "Wrap",
+                    "value": "repeat"
+                },
+                {
+                    "name": "Color",
+                    "value": 0
+                },
+                {
+                    "name": "Pixel Format index",
+                    "value": 4
+                },
+                {
+                    "name": "Pixel Format",
+                    "value": "RGBA 8bit ubyte"
+                },
+                {
+                    "name": "Integer",
+                    "value": 0
+                },
+                {
+                    "name": "Seed",
+                    "value": 23
+                },
+                {
+                    "name": "Channel R",
+                    "value": 1
+                },
+                {
+                    "name": "Min R",
+                    "value": 0
+                },
+                {
+                    "name": "Max R",
+                    "value": 1
+                },
+                {
+                    "name": "Channel G",
+                    "value": 1
+                },
+                {
+                    "name": "Min G",
+                    "value": 0
+                },
+                {
+                    "name": "Max G",
+                    "value": 1
+                },
+                {
+                    "name": "Channel B",
+                    "value": 1
+                },
+                {
+                    "name": "Min B",
+                    "value": 0
+                },
+                {
+                    "name": "Max B",
+                    "value": 1
+                },
+                {
+                    "name": "Channel A",
+                    "value": 1
+                },
+                {
+                    "name": "Min A",
+                    "value": 1
+                },
+                {
+                    "name": "Max A",
+                    "value": 1
+                }
+            ],
+            "portsOut": [
+                {
+                    "name": "Texture",
+                    "links": [
+                        {
+                            "portIn": "Texture",
+                            "portOut": "Texture",
+                            "objIn": "brfxdzi2i",
+                            "objOut": "i496f0hhf"
+                        }
+                    ]
+                },
+                {
+                    "name": "Total Pixel",
+                    "value": 100
+                }
+            ],
+            "objName": "Ops.Gl.Textures.NoiseTexture"
+        },
+        {
+            "id": "r90ofhvbh",
+            "attribs": {},
+            "portsIn": [
+                {
+                    "name": "render",
+                    "title": "Trigger"
+                },
+                {
+                    "name": "Render Mesh",
+                    "value": 1,
+                    "title": "Render"
+                },
+                {
+                    "name": "width",
+                    "value": 50
+                },
+                {
+                    "name": "height",
+                    "value": 50
+                },
+                {
+                    "name": "pivot x index",
+                    "value": 1
+                },
+                {
+                    "name": "pivot x",
+                    "value": "center"
+                },
+                {
+                    "name": "pivot y index",
+                    "value": 1
+                },
+                {
+                    "name": "pivot y",
+                    "value": "center"
+                },
+                {
+                    "name": "axis index",
+                    "value": 0
+                },
+                {
+                    "name": "axis",
+                    "value": "xy"
+                },
+                {
+                    "name": "Flip TexCoord X",
+                    "value": 0
+                },
+                {
+                    "name": "Flip TexCoord Y",
+                    "value": 1
+                },
+                {
+                    "name": "num columns",
+                    "value": 60
+                },
+                {
+                    "name": "num rows",
+                    "value": 60
+                }
+            ],
+            "objName": "Ops.Graphics.Meshes.Rectangle_v4"
+        },
+        {
+            "id": "lyy25srmz",
+            "attribs": {},
+            "portsIn": [
+                {
+                    "name": "enable depth testing",
+                    "value": 1
+                },
+                {
+                    "name": "Write to depth buffer",
+                    "value": 1
+                },
+                {
+                    "name": "width",
+                    "value": 1
+                },
+                {
+                    "name": "AntiAlias",
+                    "value": 0.95
+                },
+                {
+                    "name": "diffuse r",
+                    "value": 0.5397681137402849
+                },
+                {
+                    "name": "diffuse g",
+                    "value": 0.012828667958577475
+                },
+                {
+                    "name": "diffuse b",
+                    "value": 0.7820833333333334
+                },
+                {
+                    "name": "diffuse A",
+                    "value": 1
+                },
+                {
+                    "name": "fill",
+                    "value": 0
+                },
+                {
+                    "name": "Fill R",
+                    "value": 0.271937183213234
+                },
+                {
+                    "name": "Fill G",
+                    "value": 0.18292556762695314
+                },
+                {
+                    "name": "Fill B",
+                    "value": 0.29500000000000004
+                },
+                {
+                    "name": "Fill A",
+                    "value": 1
+                }
+            ],
+            "portsOut": [
+                {
+                    "name": "trigger",
+                    "links": [
+                        {
+                            "portIn": "render",
+                            "portOut": "trigger",
+                            "objIn": "8e2joccji",
+                            "objOut": "lyy25srmz"
+                        }
+                    ]
+                }
+            ],
+            "objName": "Ops.Gl.Shader.WireframeMaterial_v2"
+        },
+        {
+            "id": "07znh3gfg",
+            "attribs": {},
+            "portsIn": [
+                {
+                    "name": "Diffuse R",
+                    "value": 1
+                },
+                {
+                    "name": "Diffuse G",
+                    "value": 0.096099853515625
+                },
+                {
+                    "name": "Diffuse B",
+                    "value": 0.9483082103729245
+                },
+                {
+                    "name": "Diffuse A",
+                    "value": 0.804
+                },
+                {
+                    "name": "Double Sided",
+                    "value": 1
+                },
+                {
+                    "name": "Colorize Texture",
+                    "value": 0
+                }
+            ],
+            "portsOut": [
+                {
+                    "name": "next",
+                    "links": [
+                        {
+                            "portIn": "render",
+                            "portOut": "next",
+                            "objIn": "bmv1zrtac",
+                            "objOut": "07znh3gfg"
+                        }
+                    ]
+                }
+            ],
+            "objName": "Ops.Gl.Phong.LambertMaterial_v2"
+        },
+        {
+            "id": "qk50fta3p",
+            "attribs": {},
+            "portsIn": [
+                {
+                    "name": "Frequency",
+                    "value": 0.2
+                },
+                {
+                    "name": "Waveform index",
+                    "value": 0
+                },
+                {
+                    "name": "Waveform",
+                    "value": "sine"
+                },
+                {
+                    "name": "Pulse Width",
+                    "value": 0.5
+                },
+                {
+                    "name": "Seed",
+                    "value": 0
+                },
+                {
+                    "name": "Phase",
+                    "value": 0
+                },
+                {
+                    "name": "Timer index",
+                    "value": 0
+                },
+                {
+                    "name": "Timer",
+                    "value": "Auto"
+                },
+                {
+                    "name": "Time",
+                    "value": 0
+                },
+                {
+                    "name": "Play",
+                    "value": 1
+                },
+                {
+                    "name": "Range Min",
+                    "value": -10
+                },
+                {
+                    "name": "Range Max",
+                    "value": 10
+                }
+            ],
+            "portsOut": [
+                {
+                    "name": "Result",
+                    "links": [
+                        {
+                            "portIn": "rotZ",
+                            "portOut": "Result",
+                            "objIn": "wm84aeqbn",
+                            "objOut": "qk50fta3p"
+                        }
+                    ]
+                },
+                {
+                    "name": "Cycle Position",
+                    "value": 0.5017864159956957
+                }
+            ],
+            "objName": "Ops.Anim.LFO_v4"
+        },
+        {
+            "id": "wm84aeqbn",
+            "attribs": {},
+            "portsIn": [
+                {
+                    "name": "posX",
+                    "value": 0
+                },
+                {
+                    "name": "posY",
+                    "value": 0
+                },
+                {
+                    "name": "posZ",
+                    "value": 0
+                },
+                {
+                    "name": "scale",
+                    "value": 1
+                },
+                {
+                    "name": "rotX",
+                    "value": 0
+                },
+                {
+                    "name": "rotY",
+                    "value": 0
+                }
+            ],
+            "portsOut": [
+                {
+                    "name": "trigger",
+                    "links": [
+                        {
+                            "portIn": "Render",
+                            "portOut": "trigger",
+                            "objIn": "p0tycgue0",
+                            "objOut": "wm84aeqbn"
+                        }
+                    ]
+                }
+            ],
+            "objName": "Ops.Graphics.Transform"
+        },
+        {
+            "id": "p6wl9a1g1",
+            "attribs": {},
+            "portsIn": [
+                {
+                    "name": "Amount of points",
+                    "value": 100
+                },
+                {
+                    "name": "Sphere size",
+                    "value": 200
+                },
+                {
+                    "name": "Random seed",
+                    "value": 0
+                },
+                {
+                    "name": "Random distance from sphere",
+                    "value": 0
+                },
+                {
+                    "name": "Distribution index",
+                    "value": 0
+                },
+                {
+                    "name": "Distribution",
+                    "value": "Uniform"
+                }
+            ],
+            "portsOut": [
+                {
+                    "name": "Array out",
+                    "links": [
+                        {
+                            "portIn": "Array",
+                            "portOut": "Array out",
+                            "objIn": "bq6zabggl",
+                            "objOut": "p6wl9a1g1"
+                        }
+                    ]
+                },
+                {
+                    "name": "Total points",
+                    "value": 100
+                },
+                {
+                    "name": "Array length",
+                    "value": 300
+                }
+            ],
+            "objName": "Ops.Array.PointArray.PointsSphereRandom"
+        },
+        {
+            "id": "bq6zabggl",
+            "attribs": {},
+            "portsIn": [
+                {
+                    "name": "Array",
+                    "title": "Positions"
+                },
+                {
+                    "name": "Num Points",
+                    "value": 0
+                },
+                {
+                    "name": "Scramble Texcoords",
+                    "value": 1
+                },
+                {
+                    "name": "Seed",
+                    "value": 1
+                },
+                {
+                    "name": "Coordinates",
+                    "value": 0,
+                    "title": "Texture Coordinates"
+                },
+                {
+                    "name": "Point sizes",
+                    "value": 0
+                },
+                {
+                    "name": "Vertex Colors",
+                    "value": 0
+                }
+            ],
+            "objName": "Ops.Gl.Meshes.PointCloudFromArray_v2"
+        },
+        {
+            "id": "92ddd8wt9",
+            "attribs": {},
+            "portsIn": [
+                {
+                    "name": "PointSize",
+                    "value": 3
+                },
+                {
+                    "name": "Size in Pixels",
+                    "value": 0
+                },
+                {
+                    "name": "Random Size",
+                    "value": 0
+                },
+                {
+                    "name": "Round",
+                    "value": 1
+                },
+                {
+                    "name": "Round Antialias",
+                    "value": 0
+                },
+                {
+                    "name": "Scale by Distance",
+                    "value": 0
+                },
+                {
+                    "name": "r",
+                    "value": 0.3587355493114642
+                },
+                {
+                    "name": "g",
+                    "value": 0.16589363336563112
+                },
+                {
+                    "name": "b",
+                    "value": 0.7952604166666667
+                },
+                {
+                    "name": "a",
+                    "value": 0.684
+                },
+                {
+                    "name": "Vertex Colors",
+                    "value": 0
+                },
+                {
+                    "name": "Colorize Texture",
+                    "value": 0
+                },
+                {
+                    "name": "Mask Channel index",
+                    "value": 0
+                },
+                {
+                    "name": "Mask Channel",
+                    "value": "R"
+                },
+                {
+                    "name": "Colorize Randomize",
+                    "value": 0
+                },
+                {
+                    "name": "Point Size Channel index",
+                    "value": 0
+                },
+                {
+                    "name": "Point Size Channel",
+                    "value": "R"
+                },
+                {
+                    "name": "Texture Point Size Mul",
+                    "value": 1
+                },
+                {
+                    "name": "Map Size 0 index",
+                    "value": 0
+                },
+                {
+                    "name": "Map Size 0",
+                    "value": "Black"
+                },
+                {
+                    "name": "Flip Texture",
+                    "value": 0
+                },
+                {
+                    "name": "Atlas Cross Fade",
+                    "value": 0
+                },
+                {
+                    "name": "Atlas Repeat X ",
+                    "value": 1
+                },
+                {
+                    "name": "Min Point Size",
+                    "value": 0
+                }
+            ],
+            "portsOut": [
+                {
+                    "name": "trigger",
+                    "links": [
+                        {
+                            "portIn": "exe",
+                            "portOut": "trigger",
+                            "objIn": "bq6zabggl",
+                            "objOut": "92ddd8wt9"
+                        }
+                    ]
+                }
+            ],
+            "objName": "Ops.Gl.Shader.PointMaterial_v6"
+        }
+    ],
+    "export": {
+        "time": "2026-12-28 23:51",
+        "service": "html",
+        "exportNumber": 4
+    }
+}
